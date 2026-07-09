@@ -34,7 +34,7 @@ platform {
 }
 
 loom {
-	accessWidenerPath = rootProject.file("src/main/resources/aw/${stonecutter.current.version}.accesswidener")
+	accessWidenerPath = rootProject.file("src/main/resources/aw/${stonecutter.current.version}.classtweaker")
 	runs.named("client") {
 		client()
 		ideConfigGenerated(true)
